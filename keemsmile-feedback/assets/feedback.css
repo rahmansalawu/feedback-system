@@ -1,0 +1,121 @@
+.keemsmile-feedback {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.keemsmile-feedback__step {
+  display: none;
+}
+
+.keemsmile-feedback__step--active {
+  display: block;
+}
+
+.keemsmile-feedback__stars {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.keemsmile-feedback__star {
+  font-size: 32px;
+  background: none;
+  border: none;
+  color: #e2e8f0;
+  cursor: pointer;
+}
+
+.keemsmile-feedback__star.is-active {
+  color: #fbbf24;
+}
+
+.keemsmile-feedback__label {
+  display: block;
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+.keemsmile-feedback__textarea,
+.keemsmile-feedback__input,
+.keemsmile-feedback select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5f5;
+  border-radius: 10px;
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+.keemsmile-feedback__primary,
+.keemsmile-feedback__secondary {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.keemsmile-feedback__primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.keemsmile-feedback__secondary {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.keemsmile-feedback__error {
+  margin-top: 12px;
+  color: #dc2626;
+}
+
+.keemsmile-feedback__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.keemsmile-feedback__actions {
+  display: flex;
+  gap: 12px;
+}
+
+.keemsmile-feedback__share-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.keemsmile-feedback__share-link {
+  padding: 12px 16px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.keemsmile-feedback__reviews {
+  display: grid;
+  gap: 16px;
+}
+
+.keemsmile-feedback__review {
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.keemsmile-feedback__review-stars {
+  color: #fbbf24;
+  margin-bottom: 8px;
+}
